@@ -170,6 +170,25 @@
         "Mutant Ape Yacht Club"
       ],
       "cowpedia_term": "CC0 Public Domain Architecture"
+    },
+    {
+      "episode_number": 10,
+      "air_date": "2026-11-16",
+      "featured_ids": [
+        "curio_cards",
+        "azuki",
+        "ringers_by_dmitri_cherniak",
+        "uniswap_v3_positions",
+        "nodemonkes"
+      ],
+      "featured_names": [
+        "Curio Cards",
+        "Azuki",
+        "Ringers by Dmitri Cherniak",
+        "Uniswap v3 Positions",
+        "NodeMonkes"
+      ],
+      "cowpedia_term": "Dynamic Metadata & Oracles"
     }
   ]
 }
