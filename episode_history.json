@@ -208,6 +208,25 @@
         "DeGods"
       ],
       "cowpedia_term": "Fractionalized NFTs"
+    },
+    {
+      "episode_number": 12,
+      "air_date": "2026-12-01",
+      "featured_ids": [
+        "cryptoadz_by_gremplin",
+        "world_of_women",
+        "gazers_by_matt_kane",
+        "sudoswap_amm_pools",
+        "sappy_seals"
+      ],
+      "featured_names": [
+        "CrypToadz by Gremplin",
+        "World of Women",
+        "Gazers by Matt Kane",
+        "SudoSwap AMM Pools",
+        "Sappy Seals"
+      ],
+      "cowpedia_term": "Layer-2 Rollups & Gas Optimization"
     }
   ]
 }
